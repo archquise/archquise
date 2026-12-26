@@ -1,13 +1,13 @@
 {
- "key": "c9368eae",
+ "key": "1ad09da",
  "stars": 1,
- "contributions": 193,
- "repos": 47,
+ "contributions": 179,
+ "repos": 15,
  "followers": 1,
  "languages": [
   [
    "Python",
-   960800
+   951176
   ],
   [
    "HTML",
@@ -147,15 +147,6 @@
    "topics": []
   },
   {
-   "name": "PixelPlayer",
-   "url": "https://github.com/archquise/PixelPlayer",
-   "text": "privacy-first Android music player built with Material 3 Expressive. Play offline, sync lyrics, fine-tune with equalizer presets, and cast to your devices.",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
    "name": "moonlight-android-no-keyboard-shortcut",
    "url": "https://github.com/archquise/moonlight-android-no-keyboard-shortcut",
    "text": "[UNOFFICIAL] GameStream client for Android, with Accessibility support",
@@ -174,39 +165,12 @@
    "topics": []
   },
   {
-   "name": "UxPlay",
-   "url": "https://github.com/archquise/UxPlay",
-   "text": "AirPlay Unix mirroring server",
-   "fork": true,
-   "stars": 0,
-   "language": "C",
-   "topics": []
-  },
-  {
-   "name": "inugram",
-   "url": "https://github.com/archquise/inugram",
-   "text": "a very cool and dog-pilled fork (or rather, patchset) of Telegram Android",
-   "fork": true,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
    "name": "Heroku",
    "url": "https://github.com/archquise/Heroku",
    "text": "The most fresh and updateable developer-oriented Telegram userbot",
    "fork": true,
    "stars": 0,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "voxy",
-   "url": "https://github.com/archquise/voxy",
-   "text": "An LoD rendering mod for minecraft",
-   "fork": true,
-   "stars": 0,
-   "language": "Java",
    "topics": []
   },
   {
@@ -225,42 +189,6 @@
    "fork": true,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "ubtlfork",
-   "url": "https://github.com/archquise/ubtlfork",
-   "text": "Pure Python 3 MTProto API Telegram client library, for bots too!",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "LSPosed",
-   "url": "https://github.com/archquise/LSPosed",
-   "text": "LSPosed Framework resuscitated",
-   "fork": true,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "Action_OnePlus_MKSU_SUSFS",
-   "url": "https://github.com/archquise/Action_OnePlus_MKSU_SUSFS",
-   "text": "使用Github Action自动编译一加SukiSU内核",
-   "fork": true,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "pytgcalls",
-   "url": "https://github.com/archquise/pytgcalls",
-   "text": "Async client API for the Telegram Calls",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   },
   {
@@ -291,51 +219,6 @@
    "topics": []
   },
   {
-   "name": "anilibria.py",
-   "url": "https://github.com/archquise/anilibria.py",
-   "text": "Python async api wrapper for anilibria.tv",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "OpenCore-Legacy-Patcher",
-   "url": "https://github.com/archquise/OpenCore-Legacy-Patcher",
-   "text": "Experience macOS just like before",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Quotes",
-   "url": "https://github.com/archquise/Quotes",
-   "text": "✨ Service for generating quote images using Jinja2 templates",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "rlottie",
-   "url": "https://github.com/archquise/rlottie",
-   "text": "A platform independent standalone library that plays Lottie Animation.",
-   "fork": true,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "Mategram",
-   "url": "https://github.com/archquise/Mategram",
-   "text": "Mategram is an unofficial Telegram client built with Kotlin, utilizing Jetpack Compose and Material 3 design.",
-   "fork": true,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
-  {
    "name": "nvidia-shadowplay-compressor",
    "url": "https://github.com/archquise/nvidia-shadowplay-compressor",
    "text": "Three simple .bat scripts for Windows that compress your game records and make them much easier to share",
@@ -345,111 +228,12 @@
    "topics": []
   },
   {
-   "name": "Telegram",
-   "url": "https://github.com/archquise/Telegram",
-   "text": "Telegram for Android source",
-   "fork": true,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "genshin-fps-unlock",
-   "url": "https://github.com/archquise/genshin-fps-unlock",
-   "text": "unlocks the 60 fps cap",
-   "fork": true,
-   "stars": 0,
-   "language": "C#",
-   "topics": []
-  },
-  {
-   "name": "tahoe-recovery",
-   "url": "https://github.com/archquise/tahoe-recovery",
-   "text": "A workflow file that downloads macOS Tahoe recovery image",
-   "fork": true,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "fbeassets",
-   "url": "https://github.com/archquise/fbeassets",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "archquise",
    "url": "https://github.com/archquise/archquise",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "Mapperatorinator",
-   "url": "https://github.com/archquise/Mapperatorinator",
-   "text": "A multi-model framework generating fully featured osu! beatmaps for all gamemodes from spectrogram inputs.",
-   "fork": true,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "aeza_api",
-   "url": "https://github.com/archquise/aeza_api",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "neofetch",
-   "url": "https://github.com/archquise/neofetch",
-   "text": "🖼️  A command-line system information tool written in bash 3.2+",
-   "fork": true,
-   "stars": 0,
-   "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "register",
-   "url": "https://github.com/archquise/register",
-   "text": "Grab your own sweet-looking '.is-a.dev' subdomain.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "sucrack",
-   "url": "https://github.com/archquise/sucrack",
-   "text": "brute-forcing su for fun and possibly profit",
-   "fork": true,
-   "stars": 0,
-   "language": "C",
-   "topics": []
-  },
-  {
-   "name": "zed",
-   "url": "https://github.com/archquise/zed",
-   "text": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
-   "fork": true,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
-   "name": "aassh",
-   "url": "https://github.com/archquise/aassh",
-   "text": "aassh - это простой инструмент командной строки для управления и подключения к SSH серверам. Он позволяет сохранять параметры подключения (имя пользователя, IP-адрес, порт) и легко подключаться к серверам по имени.",
-   "fork": false,
-   "stars": 0,
-   "language": "Shell",
    "topics": []
   },
   {
@@ -471,24 +255,6 @@
    "topics": []
   },
   {
-   "name": "BetterRenderDragon",
-   "url": "https://github.com/archquise/BetterRenderDragon",
-   "text": "更好的渲染龙",
-   "fork": true,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "dotfiles",
-   "url": "https://github.com/archquise/dotfiles",
-   "text": "Calla Desktop Environment",
-   "fork": true,
-   "stars": 0,
-   "language": "Lua",
-   "topics": []
-  },
-  {
    "name": "modules",
    "url": "https://github.com/archquise/modules",
    "text": "Modules for Hikka - Telegram Userbot.",
@@ -498,66 +264,12 @@
    "topics": []
   },
   {
-   "name": "HikkaRepo",
-   "url": "https://github.com/archquise/HikkaRepo",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Shell",
-   "topics": []
-  },
-  {
-   "name": "materialgram",
-   "url": "https://github.com/archquise/materialgram",
-   "text": "Telegram Desktop fork with material icons and some improvements",
-   "fork": true,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "Rayso-API",
-   "url": "https://github.com/archquise/Rayso-API",
-   "text": "Provides ray.so as a REST API version. Make beautiful and prettified code screenshots by just sending a POST or GET request.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "uYouPlus",
-   "url": "https://github.com/archquise/uYouPlus",
-   "text": "uYou+ is a modified version of uYou (made by @MiRO92) with additional features and mainly made for non jailbroken users!",
-   "fork": true,
-   "stars": 0,
-   "language": "Logos",
-   "topics": []
-  },
-  {
    "name": "ToolsMenu",
    "url": "https://github.com/archquise/ToolsMenu",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": "C#",
-   "topics": []
-  },
-  {
-   "name": "3MAtoOBJConverter",
-   "url": "https://github.com/archquise/3MAtoOBJConverter",
-   "text": "this can convert 3MA file type to OBJ file type. This script only deals with vertices and faces. This script does not include any color painting you might have done on your 3D models",
-   "fork": true,
-   "stars": 0,
-   "language": "Roff",
-   "topics": []
-  },
-  {
-   "name": "Zygisk-Il2CppDumper",
-   "url": "https://github.com/archquise/Zygisk-Il2CppDumper",
-   "text": "Using Zygisk to dump il2cpp data at runtime",
-   "fork": true,
-   "stars": 0,
-   "language": "C",
    "topics": []
   }
  ]
